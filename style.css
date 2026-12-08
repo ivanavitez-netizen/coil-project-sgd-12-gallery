@@ -213,3 +213,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
   .tips,.video-panel{padding:25px}
   footer{display:block}
 }
+
+/* VIRI SLIK */
+.photo-card .info .credit{margin:8px 0 0;font-size:12px;color:var(--hint)}
+.photo-card .info .credit a{color:var(--blue);text-decoration:underline}
+.lightbox .credit{margin:0;font-size:13px;opacity:.85}
+.lightbox .credit a{color:var(--white);text-decoration:underline}
