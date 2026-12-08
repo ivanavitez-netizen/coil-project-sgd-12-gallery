@@ -136,9 +136,13 @@
   var pollReset = document.getElementById('poll-reset');
   var memoryVotes = null;
 
+  function emptyVotes() {
+    var z = {};
+    POLL_CHOICES.forEach(function (c) { z[c] = 0; });
+    return z;
+  }
   function loadVotes() {
-    var base = {};
-    POLL_CHOICES.forEach(function (c) { base[c] = 0; });
+    var base = emptyVotes();
     try {
       var saved = JSON.parse(localStorage.getItem(POLL_KEY));
       if (saved) POLL_CHOICES.forEach(function (c) { base[c] = Number(saved[c]) || 0; });
@@ -192,7 +196,7 @@
       renderBars();
     });
     pollReset.addEventListener('click', function () {
-      saveVotes(loadVotes() && (function () { var z = {}; POLL_CHOICES.forEach(function (c) { z[c] = 0; }); return z; })());
+      saveVotes(emptyVotes());
       renderBars();
     });
   }
@@ -204,15 +208,41 @@
   var lbImg = document.getElementById('lightbox-image');
   var lbCap = document.getElementById('lightbox-caption');
   var lbClose = document.getElementById('lightbox-close');
+  var lbCredit = null;
   var lastFocus = null;
 
   var LABELS = { challenge: 'THE CHALLENGE', solutions: 'SOLUTIONS', behind: 'BEHIND THE SCENES' };
+
+  /* Vrne <p class="credit">Source: <a>…</a></p> ali null, če slika nima vira */
+  function makeCredit(p) {
+    if (!p.source) return null;
+    var el = document.createElement('p');
+    el.className = 'credit';
+    el.appendChild(document.createTextNode('Source: '));
+    if (p.sourceUrl) {
+      var a = document.createElement('a');
+      a.href = p.sourceUrl;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.textContent = p.source;
+      el.appendChild(a);
+    } else {
+      el.appendChild(document.createTextNode(p.source));
+    }
+    return el;
+  }
 
   function openLightbox(p, trigger) {
     lastFocus = trigger;
     lbImg.src = p.src;
     lbImg.alt = p.alt || p.title || '';
     lbCap.textContent = (p.title || '') + (p.caption ? ' – ' + p.caption : '');
+    if (lbCredit) {
+      lbCredit.remove();
+      lbCredit = null;
+    }
+    lbCredit = makeCredit(p);
+    if (lbCredit) lbCap.after(lbCredit);
     lightbox.hidden = false;
     lbClose.focus();
   }
@@ -243,6 +273,8 @@
       var h = document.createElement('h3'); h.textContent = p.title || '';
       var d = document.createElement('p'); d.textContent = p.caption || '';
       info.appendChild(tag); info.appendChild(h); info.appendChild(d);
+      var credit = makeCredit(p);
+      if (credit) info.appendChild(credit);
 
       card.appendChild(open); card.appendChild(info);
       grid.appendChild(card);
