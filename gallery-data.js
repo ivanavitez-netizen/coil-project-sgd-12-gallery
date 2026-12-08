@@ -10,9 +10,9 @@
   window.GALLERY_PHOTOS = [
     { category: 'challenge', title: 'Polluted stream', caption: 'A stream running through gardens with unnaturally bright blue water.', alt: 'Narrow stone-lined stream with bright blue water flowing between gardens', src: STREAM },
     { category: 'challenge', title: 'Plastic bottle', caption: 'Water in a single-use plastic bottle.', alt: 'Hand holding a small plastic bottle of spring water next to a snack bag', src: BOTTLE },
-    { category: 'challenge', title: 'Dry land', caption: 'Cracked, dried-out ground where the water has disappeared.', alt: 'Cracked dry lake bed at sunset', src: DRY },
-    { category: 'solutions', title: 'Rainwater barrels', caption: 'Blue barrels collecting rainwater from the roof.', alt: 'Row of blue rain barrels connected to a gutter beside a brick wall', src: BARRELS },
-    { category: 'solutions', title: 'Fixing a tap', caption: 'Repairing a leaking tap with a wrench.', alt: 'Hands using an adjustable wrench on a chrome bathroom tap', src: TAP },
-    { category: 'solutions', title: 'Clean mountain lake', caption: 'Clear water in a lake surrounded by forest.', alt: 'Green mountain lake with a coniferous forest behind it', src: LAKE }
+    { category: 'challenge', title: 'Dry land', caption: 'Cracked, dried-out ground where the water has disappeared.', alt: 'Cracked dry lake bed at sunset', src: DRY, source: 'Phys.org', sourceUrl: 'https://phys.org/news/2023-06-earth-drying-dry.html' },
+    { category: 'solutions', title: 'Rainwater barrels', caption: 'Blue barrels collecting rainwater from the roof.', alt: 'Row of blue rain barrels connected to a gutter beside a brick wall', src: BARRELS, source: 'Instagram', sourceUrl: 'https://www.instagram.com/p/DU0M_63jHXi/' },
+    { category: 'solutions', title: 'Fixing a tap', caption: 'Repairing a leaking tap with a wrench.', alt: 'Hands using an adjustable wrench on a chrome bathroom tap', src: TAP, source: 'tmtcentral.co.uk', sourceUrl: 'https://tmtcentral.co.uk/leaky-tap-fix-it-quickly/' },
+    { category: 'solutions', title: 'Clean water', caption: 'Clear water in a lake surrounded by forest.', alt: 'Green mountain lake with a coniferous forest behind it', src: LAKE }
   ];
 })();
