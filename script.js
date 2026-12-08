@@ -1,11 +1,273 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Student COIL SDG interactive gallery"><title>Our SDG Story | COIL 2026</title><link rel="stylesheet" href="style.css?v=3"></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="nav"><a class="brand" href="#home"><span class="brand-mark">✳</span> COIL<span class="brand-light"> / SDG LAB</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="navlinks">☰ Menu</button><nav id="navlinks" aria-label="Main navigation"><a href="#problem">The Problem</a><a href="#gallery">Gallery</a><a href="#solutions">Take Action</a><a href="#journey">Our Journey</a><a href="#team">Our Team</a></nav></header>
-<main id="main"><section class="hero" id="home"><div class="hero-inner"><span class="eyebrow">COIL PROJECT 2026 · STUDENT SHOWCASE</span><div class="sdg-chip">SDG 6 <span>Clean Water & Sanitation</span></div><h1>Every drop counts.<br><em>Clean water for all.</em></h1><p class="lead">How can we protect water and make sure everyone has safe water and sanitation? Explore our story, photos and ideas.</p><div class="hero-actions"><a class="btn btn-light" href="#gallery">Explore the gallery ↗</a><a class="btn btn-outline" href="#solutions">Try our interactive quiz →</a></div><p class="hero-hint">✎ REPLACE: title, introduction and background photo</p></div><div class="hero-art" aria-hidden="true"><span class="art-orbit">6</span><span class="art-label">SAVE<br>PROTECT<br>SHARE</span></div></section>
-<section class="section intro" id="problem"><div class="section-heading"><div><span class="kicker">01 / UNDERSTAND</span><h2>The problem <span class="accent">we see.</span></h2></div><p>Introduce one specific challenge related to clean water and sanitation. Explain why it matters and whom it affects.</p></div><div class="problem-grid"><article class="problem-main"><span class="small-tag">OUR CHALLENGE</span><h3>Safe water is not available to everyone.</h3><p>Millions of people still lack access to safe drinking water and basic sanitation. Water is also wasted and polluted in everyday life. Saving water and keeping it clean protects health, nature and future generations.</p><p class="hint">✎ REPLACE: Write 3–5 sentences about your own researched problem. Add a reliable source for factual claims.</p><a class="text-link" href="https://sdgs.un.org/goals/goal6" target="_blank" rel="noopener noreferrer">Learn more about SDG 6 ↗</a></article><aside class="fact-card"><div class="fact-icon">💧</div><h3>Water is life. Use it wisely.</h3><p>Could you use less water, keep it clean, or help others get access to it?</p><span class="fact-bottom">YOUR KEY MESSAGE GOES HERE</span></aside></div></section>
-<section class="section gallery-section" id="gallery"><div class="section-heading"><div><span class="kicker">02 / DOCUMENT</span><h2>Through <span class="accent">our lens.</span></h2></div><p>Replace these sample illustrations with your own edited photographs. Minimum: six original photographs per student.</p></div><div class="filters" role="group" aria-label="Filter photographs"><button class="filter active" data-filter="all" aria-pressed="true">All photos</button><button class="filter" data-filter="challenge" aria-pressed="false">The challenge</button><button class="filter" data-filter="solutions" aria-pressed="false">Solutions</button><button class="filter" data-filter="behind" aria-pressed="false">Behind the scenes</button></div><div class="photo-grid" id="photo-grid"></div><p class="hint gallery-hint">✎ REPLACE: Add at least 12 own photos in <code>assets/images/</code>, then update <code>gallery-data.js</code>. Click a photo to open it.</p></section>
-<section class="section action-section" id="solutions"><div class="section-heading"><div><span class="kicker">03 / ACT</span><h2>Ideas into <span class="accent">action.</span></h2></div><p>Choose at least one interactive element: a quiz, survey, game, calculator or your own mini-app. This template includes two examples.</p></div><div class="action-grid"><article class="interactive-card"><span class="small-tag">INTERACTIVE QUIZ</span><h3>What would you do?</h3><p>Choose an answer and receive instant feedback.</p><div id="quiz" class="quiz"><div class="quiz-meta"><span id="quiz-progress">Question 1 of 3</span><span id="quiz-score">Score: 0</span></div><div class="progress-track"><div id="quiz-bar"></div></div><h4 id="quiz-question"></h4><div id="quiz-options" class="quiz-options"></div><p id="quiz-feedback" class="feedback" aria-live="polite"></p><button id="quiz-next" class="btn btn-dark" hidden>Next question →</button><div id="quiz-finish" hidden><h4 id="quiz-result"></h4><button id="quiz-restart" class="btn btn-dark">Try again ↻</button></div></div></article><article class="interactive-card survey-card"><span class="small-tag">INSTANT SURVEY</span><h3>What is your first step?</h3><p>Vote to see an immediate chart of the responses <strong>in this browser session</strong>.</p><fieldset id="poll"><legend>How would you save water?</legend><div id="poll-options"></div><button id="poll-vote" class="btn btn-dark" type="button">Submit my answer</button></fieldset><div id="poll-results" hidden aria-live="polite"><p class="results-note">Demo results (saved only in your browser)</p><div id="poll-bars"></div><button id="poll-reset" class="text-button" type="button">Reset demo votes</button></div><p class="hint">✎ OPTIONAL: For results shared by all visitors, connect a database/backend. GitHub Pages alone does not store shared survey responses.</p></article></div><div class="tips"><h3>Three actions you can take today</h3><div class="tip-grid"><div><span>01</span><h4>Save</h4><p>Turn off the tap while brushing and take shorter showers.</p></div><div><span>02</span><h4>Protect</h4><p>Never pour chemicals, oil or medicines down the drain.</p></div><div><span>03</span><h4>Share</h4><p>Spread the word and support projects that bring clean water to others.</p></div></div><p class="hint">✎ REPLACE: These tips with your own solutions related to SDG 6.</p></div></section>
-<section class="section journey-section" id="journey"><div class="section-heading"><div><span class="kicker">04 / CREATE</span><h2>Our <span class="accent">journey.</span></h2></div><p>Show how you researched the problem, took photos, designed the gallery and tested your interactive idea.</p></div><div class="timeline"><div><b>01</b><h3>Research</h3><p>We chose our SDG and explored the challenge.</p></div><div><b>02</b><h3>Capture</h3><p>We took original photos and edited them.</p></div><div><b>03</b><h3>Build</h3><p>We created our website and interactive content.</p></div><div><b>04</b><h3>Share</h3><p>We tested the gallery and published it on GitHub Pages.</p></div></div><div class="video-panel"><div><span class="small-tag">OPTIONAL PROJECT VIDEO</span><h3>Behind the scenes</h3><p>Add a short video about how you created the project. Use a YouTube embed or your own optimized MP4 file.</p><p class="hint">✎ REPLACE: The placeholder with your video embed.</p></div><div class="video-placeholder"><span>▶</span><strong>Project video</strong><small>Insert your video here</small></div></div></section>
-<section class="section team-section" id="team"><div class="section-heading"><div><span class="kicker">05 / CONNECT</span><h2>Meet the <span class="accent">creators.</span></h2></div><p>Introduce both students, explain who contributed what, and include both introductory videos from Task 3.</p></div><div class="team-grid"><article class="student"><div class="avatar">U</div><span class="small-tag">ULA</span><h3>Ula</h3><p>Photography, SDG introduction and homepage design.</p><div class="video-slot">▶ Introduction video Ula <small>Replace with embedded video</small></div></article><article class="student"><div class="avatar second">I</div><span class="small-tag">IVANA</span><h3>Ivana</h3><p>Problem research, interactive quiz and photo editing.</p><div class="video-slot">▶ Introduction video Ivana <small>Replace with embedded video</small></div></article></div></section>
-<section class="closing"><span class="kicker">06 / INSPIRE</span><h2>Every drop<br><em>makes a difference.</em></h2><p>What will you do today?</p><a class="btn btn-light" href="#home">Back to the top ↑</a><p class="hint">✎ REPLACE: Your own final message and call to action.</p></section></main><footer><div><strong>COIL / SDG LAB</strong><p>Student-created interactive gallery · 2026</p></div><p>Made by Ula & Ivana · <a href="https://sdgs.un.org/goals" target="_blank" rel="noopener noreferrer">UN Sustainable Development Goals ↗</a></p></footer>
-<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer"><button id="lightbox-close" class="lightbox-close" aria-label="Close photo viewer">×</button><img id="lightbox-image" src="" alt=""><p id="lightbox-caption"></p></div><script src="gallery-data.js?v=3"></script><script src="script.js?v=3"></script></body></html>
+(function () {
+  'use strict';
+
+  /* ===== MENI (mobilni) ===== */
+  var toggle = document.querySelector('.menu-toggle');
+  var navLinks = document.getElementById('navlinks');
+  if (toggle && navLinks) {
+    toggle.addEventListener('click', function () {
+      var open = navLinks.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navLinks.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        navLinks.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  /* ===== KVIZ ===== */
+  var QUESTIONS = [
+    {
+      q: 'Which action saves the most water in daily life?',
+      options: ['Leaving the tap running while brushing', 'Fixing a leaking tap', 'Washing a half-empty dishwasher', 'Taking a long bath'],
+      correct: 1,
+      explain: 'A single dripping tap can waste thousands of litres of water per year.'
+    },
+    {
+      q: 'What should you NEVER pour down the drain?',
+      options: ['Cold water', 'Cooking oil and chemicals', 'Soapy water from washing hands', 'Water used to boil vegetables'],
+      correct: 1,
+      explain: 'Oil, chemicals and medicines pollute water and are hard to remove in treatment plants.'
+    },
+    {
+      q: 'SDG 6 aims to ensure access to…',
+      options: ['Cheap energy for everyone', 'Clean water and sanitation for all', 'Quality education for all', 'Life below water only'],
+      correct: 1,
+      explain: 'SDG 6 is "Clean Water and Sanitation" – safe water and toilets for everyone by 2030.'
+    }
+  ];
+
+  var quizState = { index: 0, score: 0, answered: false };
+  var elProgress = document.getElementById('quiz-progress');
+  var elScore = document.getElementById('quiz-score');
+  var elBar = document.getElementById('quiz-bar');
+  var elQuestion = document.getElementById('quiz-question');
+  var elOptions = document.getElementById('quiz-options');
+  var elFeedback = document.getElementById('quiz-feedback');
+  var elNext = document.getElementById('quiz-next');
+  var elFinish = document.getElementById('quiz-finish');
+  var elResult = document.getElementById('quiz-result');
+  var elRestart = document.getElementById('quiz-restart');
+
+  function renderQuestion() {
+    var item = QUESTIONS[quizState.index];
+    quizState.answered = false;
+    elProgress.textContent = 'Question ' + (quizState.index + 1) + ' of ' + QUESTIONS.length;
+    elScore.textContent = 'Score: ' + quizState.score;
+    elBar.style.width = (quizState.index / QUESTIONS.length * 100) + '%';
+    elQuestion.textContent = item.q;
+    elQuestion.hidden = false;
+    elOptions.hidden = false;
+    elOptions.innerHTML = '';
+    elFeedback.textContent = '';
+    elFeedback.className = 'feedback';
+    elNext.hidden = true;
+    elFinish.hidden = true;
+
+    item.options.forEach(function (text, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = text;
+      b.addEventListener('click', function () { answer(i); });
+      elOptions.appendChild(b);
+    });
+  }
+
+  function answer(i) {
+    if (quizState.answered) return;
+    quizState.answered = true;
+    var item = QUESTIONS[quizState.index];
+    var buttons = elOptions.querySelectorAll('button');
+    buttons.forEach(function (b, idx) {
+      b.disabled = true;
+      if (idx === item.correct) b.classList.add('correct');
+    });
+    if (i === item.correct) {
+      quizState.score++;
+      elFeedback.textContent = '✓ Correct! ' + item.explain;
+    } else {
+      buttons[i].classList.add('wrong');
+      elFeedback.textContent = '✗ Not quite. ' + item.explain;
+    }
+    elScore.textContent = 'Score: ' + quizState.score;
+    elNext.textContent = quizState.index === QUESTIONS.length - 1 ? 'See result →' : 'Next question →';
+    elNext.hidden = false;
+  }
+
+  function finishQuiz() {
+    elBar.style.width = '100%';
+    elQuestion.hidden = true;
+    elOptions.hidden = true;
+    elFeedback.textContent = '';
+    elNext.hidden = true;
+    var msg = quizState.score === QUESTIONS.length
+      ? 'Perfect! You are a water hero 💧'
+      : quizState.score >= 2 ? 'Great job! Almost there.' : 'Good start – try again and learn more!';
+    elResult.textContent = 'You scored ' + quizState.score + ' / ' + QUESTIONS.length + '. ' + msg;
+    elFinish.hidden = false;
+  }
+
+  if (elQuestion && elOptions && elNext) {
+    elNext.addEventListener('click', function () {
+      if (quizState.index < QUESTIONS.length - 1) {
+        quizState.index++;
+        renderQuestion();
+      } else {
+        finishQuiz();
+      }
+    });
+    elRestart.addEventListener('click', function () {
+      quizState.index = 0;
+      quizState.score = 0;
+      renderQuestion();
+    });
+    renderQuestion();
+  }
+
+  /* ===== ANKETA ===== */
+  var POLL_KEY = 'sdg-poll-votes';
+  var POLL_CHOICES = ['Shorter showers', 'Fix leaks', 'Keep water clean'];
+  var pollOptions = document.getElementById('poll-options');
+  var pollVote = document.getElementById('poll-vote');
+  var pollResults = document.getElementById('poll-results');
+  var pollBars = document.getElementById('poll-bars');
+  var pollReset = document.getElementById('poll-reset');
+  var memoryVotes = null;
+
+  function loadVotes() {
+    var base = {};
+    POLL_CHOICES.forEach(function (c) { base[c] = 0; });
+    try {
+      var saved = JSON.parse(localStorage.getItem(POLL_KEY));
+      if (saved) POLL_CHOICES.forEach(function (c) { base[c] = Number(saved[c]) || 0; });
+      return base;
+    } catch (e) {
+      return memoryVotes || base;
+    }
+  }
+  function saveVotes(v) {
+    memoryVotes = v;
+    try { localStorage.setItem(POLL_KEY, JSON.stringify(v)); } catch (e) { /* ignore */ }
+  }
+
+  function renderBars() {
+    var votes = loadVotes();
+    var total = POLL_CHOICES.reduce(function (s, c) { return s + votes[c]; }, 0);
+    pollBars.innerHTML = '';
+    POLL_CHOICES.forEach(function (c) {
+      var pct = total ? Math.round(votes[c] / total * 100) : 0;
+      var row = document.createElement('div');
+      row.className = 'poll-row';
+      var top = document.createElement('div');
+      top.className = 'poll-row-top';
+      var l = document.createElement('span'); l.textContent = c;
+      var r = document.createElement('span'); r.textContent = pct + '% (' + votes[c] + ')';
+      top.appendChild(l); top.appendChild(r);
+      var track = document.createElement('div'); track.className = 'poll-track';
+      var fill = document.createElement('div'); fill.className = 'poll-fill'; fill.style.width = pct + '%';
+      track.appendChild(fill);
+      row.appendChild(top); row.appendChild(track);
+      pollBars.appendChild(row);
+    });
+    pollResults.hidden = false;
+  }
+
+  if (pollOptions && pollVote) {
+    POLL_CHOICES.forEach(function (c, i) {
+      var label = document.createElement('label');
+      var input = document.createElement('input');
+      input.type = 'radio'; input.name = 'poll'; input.value = c; input.id = 'poll-' + i;
+      label.appendChild(input);
+      label.appendChild(document.createTextNode(' ' + c));
+      pollOptions.appendChild(label);
+    });
+    pollVote.addEventListener('click', function () {
+      var chosen = document.querySelector('input[name="poll"]:checked');
+      if (!chosen) { alert('Please choose an answer first.'); return; }
+      var votes = loadVotes();
+      votes[chosen.value]++;
+      saveVotes(votes);
+      renderBars();
+    });
+    pollReset.addEventListener('click', function () {
+      saveVotes(loadVotes() && (function () { var z = {}; POLL_CHOICES.forEach(function (c) { z[c] = 0; }); return z; })());
+      renderBars();
+    });
+  }
+
+  /* ===== GALERIJA ===== */
+  var photos = window.GALLERY_PHOTOS || [];
+  var grid = document.getElementById('photo-grid');
+  var lightbox = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lightbox-image');
+  var lbCap = document.getElementById('lightbox-caption');
+  var lbClose = document.getElementById('lightbox-close');
+  var lastFocus = null;
+
+  var LABELS = { challenge: 'THE CHALLENGE', solutions: 'SOLUTIONS', behind: 'BEHIND THE SCENES' };
+
+  function openLightbox(p, trigger) {
+    lastFocus = trigger;
+    lbImg.src = p.src;
+    lbImg.alt = p.alt || p.title || '';
+    lbCap.textContent = (p.title || '') + (p.caption ? ' – ' + p.caption : '');
+    lightbox.hidden = false;
+    lbClose.focus();
+  }
+  function closeLightbox() {
+    lightbox.hidden = true;
+    lbImg.src = '';
+    if (lastFocus) lastFocus.focus();
+  }
+
+  if (grid) {
+    photos.forEach(function (p) {
+      var card = document.createElement('article');
+      card.className = 'photo-card';
+      card.dataset.category = p.category;
+
+      var open = document.createElement('button');
+      open.type = 'button';
+      open.className = 'photo-open';
+      open.setAttribute('aria-label', 'Open photo: ' + (p.title || ''));
+      var img = document.createElement('img');
+      img.src = p.src; img.alt = p.alt || p.title || ''; img.loading = 'lazy';
+      open.appendChild(img);
+      open.addEventListener('click', function () { openLightbox(p, open); });
+
+      var info = document.createElement('div');
+      info.className = 'info';
+      var tag = document.createElement('span'); tag.textContent = LABELS[p.category] || '';
+      var h = document.createElement('h3'); h.textContent = p.title || '';
+      var d = document.createElement('p'); d.textContent = p.caption || '';
+      info.appendChild(tag); info.appendChild(h); info.appendChild(d);
+
+      card.appendChild(open); card.appendChild(info);
+      grid.appendChild(card);
+    });
+
+    document.querySelectorAll('.filter').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = btn.dataset.filter;
+        document.querySelectorAll('.filter').forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        grid.querySelectorAll('.photo-card').forEach(function (c) {
+          c.hidden = !(f === 'all' || c.dataset.category === f);
+        });
+      });
+    });
+  }
+
+  if (lightbox) {
+    lbClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !lightbox.hidden) closeLightbox();
+    });
+  }
+})();
