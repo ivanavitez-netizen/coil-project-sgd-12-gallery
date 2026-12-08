@@ -10,8 +10,8 @@
   }
 
   window.GALLERY_PHOTOS = [
-    { category: 'challenge', title: 'Polluted stream', caption: 'Replace with your own photo.', alt: 'Sample illustration', src: placeholder('#0b3c5d', '#328cc1', 'Sample 1') },
-    { category: 'challenge', title: 'Wasted water', caption: 'Replace with your own photo.', alt: 'Sample illustration', src: placeholder('#1d2d44', '#3e5c76', 'Sample 2') },
+    { category: 'challenge', title: 'Polluted stream', caption: 'A stream running through gardens with unnaturally bright blue water.', alt: 'Narrow stone-lined stream with bright blue water flowing between gardens', src: 'assets/images/stream.jpg' },
+    { category: 'challenge', title: 'Plastic bottle', caption: 'Water in a single-use plastic bottle.', alt: 'Hand holding a small plastic bottle of spring water next to a snack bag', src: 'assets/images/bottle.jpg' },
     { category: 'challenge', title: 'Dry land', caption: 'Replace with your own photo.', alt: 'Sample illustration', src: placeholder('#7b4b2a', '#d9a066', 'Sample 3') },
     { category: 'solutions', title: 'Rainwater barrel', caption: 'Replace with your own photo.', alt: 'Sample illustration', src: placeholder('#0f766e', '#2dd4bf', 'Sample 4') },
     { category: 'solutions', title: 'Fixing a tap', caption: 'Replace with your own photo.', alt: 'Sample illustration', src: placeholder('#155e75', '#22d3ee', 'Sample 5') },
